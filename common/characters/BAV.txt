@@ -1,0 +1,16 @@
+characters = {
+	BAV_Royal_Council={
+	name=BAV_royal_Council
+	portraits = {
+		civilian={
+			large=GFX_portrait_BAV_Royal_Council
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { conservative_grandee }
+			expire = "1960.1.1.1"
+			id = -1
+		}
+	}
+}
