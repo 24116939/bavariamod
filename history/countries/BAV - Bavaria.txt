@@ -25,7 +25,8 @@ set_popularities = {
 	democratic = 47
 	fascism = 13
 	communism = 15
-	neutrality = 25
+	neutrality = 24
+	Patriotism = 1
 }
 
 recruit_character = BAV_Royal_Council

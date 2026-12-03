@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_ideology_patriotism_group
+		textureFile = "gfx/interface/ideologies/patriotism_group.dds"
+	}
+}
