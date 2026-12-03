@@ -1,0 +1,59 @@
+ideologies = {
+	patriotism = {
+		types = {
+			valentinethought = {
+				
+			}
+		}
+
+		dynamic_faction_names = {
+			"FACTION_NAME_PATRIOTISM_1"
+		}
+
+		color = {
+			235 87 255
+		}
+
+		rules = {
+			can_force_government = yes
+			can_puppet = yes
+			can_send_volunteers = yes
+		}
+
+		modifiers = {
+			join_faction_tension = 0
+		}
+
+		ai_neutral = yes
+
+	}
+
+	cubism = {
+		types = {
+			cubist_purist = {
+			}
+			cuber = {
+			}
+			top_player = {
+			}
+			creator = {}
+		}
+		dynamic_faction_names = {
+			"FACTION_NAME_CUBISM_1"
+		}
+
+		color = {
+			125 255 0 
+		}
+		rules = {
+			can_join_factions = yes
+			can_puppet = yes
+			can_declare_war_on_same_ideology = no
+			can_send_volunteers = no
+			can_force_government = yes
+		}
+
+		ai_neutral = yes
+	}
+
+}
