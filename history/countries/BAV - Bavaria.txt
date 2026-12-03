@@ -29,4 +29,4 @@ set_popularities = {
 	Patriotism = 1
 }
 
-recruit_character = BAV_Royal_Council
+recruit_character = BAV_royal_council
