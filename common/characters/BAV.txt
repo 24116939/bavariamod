@@ -2,17 +2,16 @@ characters = {
 
 
 	BAV_royal_council = {
-	name = BAV_royal_council
-	portraits = {
-		civilian = {
-			large = GFX_portrait_BAV_Royal_Council
+		name = BAV_royal_council
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BAV_Royal_Council
 			}
 		}
 		country_leader = {
 			ideology = conservatism
 			traits = { conservative_grandee }
 			expire = "1960.1.1.1"
-			id: -1
 		}
 	}
 }

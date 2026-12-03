@@ -1,6 +1,6 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_portrait_BAV_Royal_Council"
-		texture_file = "gfx/leaders/BAV/BAV_Royal_Council.tga"
+		texturefile = "gfx/leaders/BAV/BAV_Royal_Council.tga"
 	}
 }
