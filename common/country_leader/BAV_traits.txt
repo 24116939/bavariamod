@@ -1,0 +1,7 @@
+leader_traits = {
+	conservative_grandee = {
+		random = no
+		sprite = 1
+		neutrality_drift = 0.05
+	}
+}
