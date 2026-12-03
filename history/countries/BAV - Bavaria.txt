@@ -28,5 +28,6 @@ set_popularities = {
 	fascism = 13
 	communism = 15
 	neutrality = 24
-	Patriotism = 1
+	patriotism = 1
+	cubism = 0
 }
