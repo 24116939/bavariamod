@@ -1,6 +1,4 @@
 characters = {
-
-
 	BAV_royal_council = {
 		name = BAV_royal_council
 		portraits = {
