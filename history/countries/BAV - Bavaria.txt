@@ -16,6 +16,8 @@ set_technology = {
 	basic_train = 1
 }
 
+recruit_character = BAV_royal_council
+
 set_politics = {
 	ruling_party = democratic
 	last_election = "1932.3.1"
@@ -28,5 +30,3 @@ set_popularities = {
 	neutrality = 24
 	Patriotism = 1
 }
-
-recruit_character = BAV_royal_council
