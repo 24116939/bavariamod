@@ -70,7 +70,7 @@ air_wings = {
 			amount = 72
 			version_name = "Messerschmitt Bf 109"
 		}
-		start_experience_factor = 0.2
+		start_experience_factor = 0.05
 	}
 }
 
@@ -82,7 +82,7 @@ instant_effect = {
 		}
 		requested_factories = 2
 		progress = 0.1
-		efficiency = 90
+		efficiency = 40
 	}
 	add_equipment_production = {
 		equipment = { 
@@ -91,17 +91,17 @@ instant_effect = {
 		}
 		requested_factories = 1
 		progress = 0.1
-		efficiency = 90
+		efficiency = 40
 	}
 	add_equipment_production = {
 		equipment = { 
 			type = small_plane_airframe_0
 			creator = "BAV"
-			version_name = "Königlich Bayerische Fliegertruppe"
+			version_name = "Messerschmitt Bf 109"
 		}
 		requested_factories = 1
 		progress = 0.1
-		efficiency = 90
+		efficiency = 40
 
 	}
 }
