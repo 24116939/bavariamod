@@ -1,37 +1,3 @@
-if = {
-	limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "my_air_oob_bba"
-	else = {
-		set_air_oob = "my_air_oob_legacy"
-	}
-}
-
-if = {
-	limit = { has_dlc = "By Blood Alone" }
-		create_equipment_variant = {
-			name = "Königlich Bayerische Fliegertruppe" 
-			type = small_plane_airframe_0
-			modules = {
-				fixed_main_weapon_slot = light_mg_4x
-				engine_type_slot = engine_1_1x
-				special_type_slot_1 = empty
-			}
-			icon = "GFX_GER_iw_small_airframe_medium"	# specific icon can be defined. Optional.
-			model = "GER_light_plane_0_entity"		# specific 3D model used can be defined. Optional.
-		}
-	else = {	#legacy variant - optional upgraded variant
-		create_equipment_variant = {
-			name = "Königlich Bayerische Fliegertruppe"
-			type = fighter_equipment_0
-			upgrades = {
-				plane_gun_upgrade = 0
-				plane_range_upgrade = 0  
-				plane_engine_upgrade = 0
-				plane_reliability_upgrade = 0
-			}
-		}
-	}
-}
 division_template = {
 	name = "Bayerische Infanterie-Division"
 	regiments = {
@@ -99,10 +65,10 @@ units = {
 
 air_wings = {
 	52 = {
-		fighter_equipment_0 = {
+		small_plane_airframe_0 = {
 			owner = "BAV"
 			amount = 72
-			version_name = "Königlich Bayerische Fliegertruppe"
+			version_name = "Messerschmitt Bf 109"
 		}
 		start_experience_factor = 0.2
 	}
@@ -120,7 +86,7 @@ instant_effect = {
 	}
 	add_equipment_production = {
 		equipment = { 
-			type = artillery_equipment
+			type = artillery_equipment_1
 			creator = "BAV"
 		}
 		requested_factories = 1
