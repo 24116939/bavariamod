@@ -38,6 +38,8 @@ create_equipment_variant = {
 }
 
 recruit_character = BAV_royal_council
+recruit_character = BAV_funny_valentine
+recruit_character = BAV_von_stroheim
 
 set_politics = {
 	ruling_party = democratic
