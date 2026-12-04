@@ -1,0 +1,107 @@
+division_template = {
+	name = "Bayerische Infanterie-Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Bayerische Reserve-Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Bayerische Kavallerie-Division"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Alpenkorps"
+	regiments = { 
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "11. Bayerische Infanterie-Division"
+		location = 9681
+		division_template = "Bayerische Infanterie-Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+		start_manpower_factor = 0.9
+	}
+	division = {
+		name = "1. Bayerische Reserve-Division"
+		location = 708
+		division_template = "Bayerische Reserve-Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.2
+		start_manpower_factor = 0.5
+	}
+	division = {
+		name = "2. Bayerische Reserve-Division"
+		location = 692
+		division_template = "Bayerische Reserve-Division"
+		start_experience_factor = 0.15
+		start_equipment_factor = 0.2
+		start_manpower_factor = 0.5
+	}
+}
+
+air_wings = {
+	52 = {
+		small_plane_airframe_0 = {
+			owner = "BAV"
+			amount = 72
+			version_name = "Messerschmitt Bf 109"
+		}
+		start_experience_factor = 0.2
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = { 
+			type = infantry_equipment_0 
+			creator = "BAV"
+		}
+		requested_factories = 2
+		progress = 0.1
+		efficiency = 90
+	}
+	add_equipment_production = {
+		equipment = { 
+			type = artillery_equipment_1
+			creator = "BAV"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 90
+	}
+	add_equipment_production = {
+		equipment = { 
+			type = small_plane_airframe_0
+			creator = "BAV"
+			version_name = "Königlich Bayerische Fliegertruppe"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 90
+
+	}
+}
