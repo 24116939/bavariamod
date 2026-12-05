@@ -31,7 +31,7 @@ BAV_von_stroheim = {
 	name = BAV_von_stroheim
 	portraits = {
 		army = {
-			small = "gfx_ideas_BAV_von_stroheim"
+			small = "gfx_ideas_BAV_von_stroheim_small"
 			large = "gfx_portrait_BAV_von_stroheim"
 		}
 	}
