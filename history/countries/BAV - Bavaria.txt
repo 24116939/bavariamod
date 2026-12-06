@@ -40,6 +40,13 @@ create_equipment_variant = {
 recruit_character = BAV_royal_council
 recruit_character = BAV_funny_valentine
 recruit_character = BAV_von_stroheim
+recruit_character = BAV_ringo_roadigan
+recruit_character = BAV_blackmore
+recruit_character = BAV_speedwagon
+recruit_character = BAV_polnareff
+recruit_character = BAV_hotpants
+recruit_character = BAV_melone
+recruit_character = BAV_steven_steel
 
 set_politics = {
 	ruling_party = democratic

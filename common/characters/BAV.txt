@@ -8,7 +8,7 @@ characters = {
 		}
 		country_leader = {
 			ideology = conservatism
-			traits = { conservative_grandee }
+			traits = { BAV_unelected_regency }
 			expire = "1960.1.1.1"
 		}
 	}
@@ -22,7 +22,7 @@ characters = {
 	}
 		country_leader = {
 			ideology = valentinethought
-			traits = { hawk economist }
+			traits = { BAV_dojyan }
 			expire = "1960.1.1.1"
 		}
 	}
@@ -52,6 +52,114 @@ characters = {
 			idea_token = von_stroheim
 			ledger = army
 			traits = { army_chief_offensive_2 }
+			cost = 100
+		}
+	}
+
+	BAV_ringo_roadigan = {
+		name = BAV_ringo_roadigan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BAV_ringo_roadigan
+			}
+			army = {
+				large = GFX_portrait_BAV_ringo_roadigan
+				small = GFX_ideas_BAV_ringo_roadigan_small
+			}
+		}
+
+		field_marshal = {
+			traits = { infantry_expert brilliant_strategist cautious ranger }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 5
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = theorist
+			idea_token = ringo_roadigan
+			ledger = army
+			traits = { military_theorist }
+			cost = 100
+		}
+	}
+	BAV_blackmore = {
+		name = BAV_blackmore
+		portraits = {
+			civilian = {
+				small = GFX_ideas_BAV_blackmore_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { silent_workhorse }
+			cost = 150
+		}
+	}
+	BAV_speedwagon = {
+		name = BAV_speedwagon
+		portraits = {
+			civilian = {
+				small = GFX_ideas_BAV_speedwagon_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { financial_expert }
+			cost = 150
+		}
+	}
+	BAV_polnareff = {
+		name = BAV_polnareff
+		portraits = {
+			civilian = {
+				small = GFX_ideas_BAV_polnareff_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { marxist_fundamentalist }
+			cost = 150
+		}
+	}
+	BAV_hotpants = {
+		name = BAV_hotpants
+		portraits = {
+			civilian = {
+				small = GFX_ideas_BAV_hotpants_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { womens_rights_activist }
+			cost = 150
+		}
+	}
+	BAV_melone = {
+		name = BAV_melone
+		portraits = {
+			civilian = {
+				small = GFX_ideas_BAV_melone_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { head_of_intelligence }
+			cost = 150
+		}
+	}
+	BAV_steven_steel = {
+		name = BAV_steven_steel
+		portraits = {
+			civilian = {
+				small = GFX_ideas_BAV_steven_steel_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { popular_figurehead }
+			cost = 150
 		}
 	}
 }
