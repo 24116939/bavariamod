@@ -1,0 +1,1086 @@
+# shared_focus = {
+# 	id = BAV_
+# 	icon = GFX_goal_generic_construct_military
+# 	cost = 5
+# 	x = 40
+# 	y = 4
+# 	#prerequisite = { focus = }
+# 	#mutually_exclusive = { focus = }
+# 	available = {
+		
+# 	}
+# 	bypass = {
+		
+# 	}
+# 	cancel_if_invalid = yes
+# 	continue_if_invalid = no
+# 	available_if_capitulated = no
+# 	completion_reward = {
+		
+# 	}
+# }
+shared_focus = {
+	id = BAV_military_rearmament_focus_1
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 12
+	y = 0
+	completion_reward = {
+		add_ideas = { BAV_rearming_stage_1 }
+		add_command_power = 25
+		add_army_experience = 25
+	}
+}
+shared_focus = {
+	id = BAV_military_rearmament_focus_2
+	icon = GFX_goal_generic_construct_military
+	cost = 10
+	x = 10
+	y = 1
+	prerequisite = { focus = BAV_military_rearmament_focus_1 }
+	# mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		53 = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+shared_focus = {
+	id = BAV_military_spy_focus_1
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 14
+	y = 1
+	prerequisite = { focus = BAV_military_rearmament_focus_1 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		if = { has_intelligence_agency = yes }
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		create_intelligence_agency = {
+			name = "Abteilung III b"
+			icon = GFX_intelligence_agency_logo_agency
+		}
+		
+	}
+}
+shared_focus = {
+	id = BAV_military_rearmament_focus_3
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 12
+	y = 2
+	prerequisite = { focus = BAV_military_rearmament_focus_2 }
+	prerequisite = { focus = BAV_military_spy_focus_1 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = BAV_rearming_stage_1
+			add_idea = BAV_rearming_stage_2
+		}
+		add_war_support = 0.05
+	}
+}
+shared_focus = {
+	id = BAV_intervene_in_the_spanish_civil_war_1
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 5
+	y = 3
+	prerequisite = { focus = BAV_military_rearmament_focus_3 }
+	#mutually_exclusive = { focus = }
+	available = {
+		SPR_scw_in_progress = yes
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		add_ideas = { BAV_intervene_in_the_spanish_civil_war}
+		add_war_support = 0.05
+	}
+}
+shared_focus = {
+	id = BAV_military_focus_1
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 8
+	y = 4
+	prerequisite = { focus = BAV_military_rearmament_focus_3 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		swap_ideas = {
+			remove_idea = BAV_rearming_stage_2
+			add_idea = BAV_rearming_stage_3
+		}
+	}
+}
+shared_focus = {
+	id = BAV_4
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 5
+	y = 5
+	prerequisite = { focus = BAV_military_focus_1 }
+	mutually_exclusive = { focus = BAV_5 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_5
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 7
+	y = 5
+	prerequisite = { focus = BAV_military_focus_1 }
+	mutually_exclusive = { focus = BAV_4}
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_6
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 9
+	y = 5
+	prerequisite = { focus = BAV_military_focus_1 }
+	mutually_exclusive = { focus = BAV_7}
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_7
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 11
+	y = 5
+	prerequisite = { focus = BAV_military_focus_1 }
+	mutually_exclusive = { focus = BAV_6}
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_8
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 5
+	y = 6
+	prerequisite = { focus = BAV_4 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_9
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 7
+	y = 6
+	prerequisite = { focus = BAV_5}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_10
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 9
+	y = 6
+	prerequisite = { focus = BAV_6 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_11
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 11
+	y = 6
+	prerequisite = { focus = BAV_7 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_12
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 5
+	y = 7
+	prerequisite = { focus = BAV_8 }
+	#mutually_exclusive = { focus = }
+	available = { 
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_13
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 7
+	y = 7
+	prerequisite = { focus = BAV_9 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_14
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 9
+	y = 7
+	prerequisite = { focus = BAV_10 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_15
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 11
+	y = 7
+	prerequisite = { focus = BAV_11 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_16
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 8
+	y = 9
+	prerequisite = { focus = BAV_12 focus = BAV_13}
+	prerequisite = { focus = BAV_14 focus = BAV_15}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_17
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 10
+	y = 10
+	prerequisite = { focus = BAV_16 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_18
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 16
+	y = 4
+	prerequisite = { focus = BAV_military_rearmament_focus_3}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_19
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 14
+	y = 5
+	prerequisite = { focus = BAV_18}
+	mutually_exclusive = { focus = BAV_20 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_20
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 18
+	y = 5
+	prerequisite = { focus = BAV_18 }
+	mutually_exclusive = { focus = BAV_19 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_21
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 16
+	y = 6
+	prerequisite = { focus = BAV_19 focus = BAV_20}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_22
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 14
+	y = 6
+	prerequisite = { focus = BAV_19}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_23
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 18
+	y = 6
+	prerequisite = { focus = BAV_20 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_24
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 13
+	y = 7
+	prerequisite = { focus = BAV_22 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_25
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 19
+	y = 7
+	prerequisite = { focus = BAV_23}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_26
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 15
+	y = 7
+	prerequisite = { focus = BAV_22 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_27
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 17
+	y = 7
+	prerequisite = { focus = BAV_23 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_29
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 23
+	y = 4
+	prerequisite = { focus = BAV_military_rearmament_focus_3 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_28
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 16
+	y = 9
+	prerequisite = { focus = BAV_26 focus = BAV_27 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_30
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 22
+	y = 5
+	prerequisite = { focus = BAV_29 }
+	mutually_exclusive = { focus = BAV_31 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_31
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 24
+	y = 5
+	prerequisite = { focus = BAV_29 }
+	mutually_exclusive = { focus = BAV_30 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_32
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 21
+	y = 6
+	prerequisite = { focus = BAV_30 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_33
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 23
+	y = 6
+	prerequisite = { focus = BAV_30 focus = BAV_31 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_34
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 25
+	y = 6
+	prerequisite = { focus = BAV_31}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_35
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 21
+	y = 7
+	prerequisite = { focus = BAV_32 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_36
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 23
+	y = 7
+	prerequisite = { focus = BAV_33 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_37
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 25
+	y = 7
+	prerequisite = { focus = BAV_34}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_38
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 21
+	y = 8
+	prerequisite = { focus = BAV_35 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_39
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 23
+	y = 8
+	prerequisite = { focus = BAV_36 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_40
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 25
+	y = 8
+	prerequisite = { focus = BAV_37 }
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_41
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 22
+	y = 9
+	prerequisite = { focus = BAV_38 }
+	prerequisite = { focus = BAV_39 }
+	mutually_exclusive = { focus = BAV_42 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_42
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 24
+	y = 9
+	prerequisite = { focus = BAV_39 }
+	prerequisite = { focus = BAV_40 }
+	mutually_exclusive = { focus = BAV_41}
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_43
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 14
+	y = 10
+	prerequisite = { focus = BAV_28}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_44
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 12
+	y = 11
+	prerequisite = { focus = BAV_17}
+	prerequisite = { focus = BAV_43}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_45
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 23
+	y = 11
+	prerequisite = { focus = BAV_41 focus = BAV_42}
+	#mutually_exclusive = { focus = }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_46
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 18
+	y = 12
+	prerequisite = { focus = BAV_45 }
+	mutually_exclusive = { focus = BAV_47 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
+shared_focus = {
+	id = BAV_47
+	icon = GFX_goal_generic_construct_military
+	cost = 5
+	x = 15
+	y = 12
+	prerequisite = { focus = BAV_44 }
+	mutually_exclusive = { focus = BAV_46 }
+	available = {
+		
+	}
+	bypass = {
+		
+	}
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	completion_reward = {
+		
+	}
+}
