@@ -111,7 +111,7 @@ shared_focus = {
 	}
 }
 shared_focus = {
-	id = BAV_2
+	id = BAV_intervene_in_the_spanish_civil_war_1
 	icon = GFX_goal_generic_construct_military
 	cost = 5
 	x = 5
@@ -119,7 +119,7 @@ shared_focus = {
 	prerequisite = { focus = BAV_military_rearmament_focus_3 }
 	#mutually_exclusive = { focus = }
 	available = {
-		
+		SPR_scw_in_progress = yes
 	}
 	bypass = {
 		
@@ -128,11 +128,12 @@ shared_focus = {
 	continue_if_invalid = no
 	available_if_capitulated = no
 	completion_reward = {
-		
+		add_ideas = { BAV_intervene_in_the_spanish_civil_war}
+		add_war_support = 0.05
 	}
 }
 shared_focus = {
-	id = BAV_3
+	id = BAV_military_focus_1
 	icon = GFX_goal_generic_construct_military
 	cost = 5
 	x = 8
@@ -149,7 +150,10 @@ shared_focus = {
 	continue_if_invalid = no
 	available_if_capitulated = no
 	completion_reward = {
-		
+		swap_ideas = {
+			remove_idea = BAV_rearming_stage_2
+			add_idea = BAV_rearming_stage_3
+		}
 	}
 }
 shared_focus = {
@@ -158,7 +162,7 @@ shared_focus = {
 	cost = 5
 	x = 5
 	y = 5
-	prerequisite = { focus = BAV_3}
+	prerequisite = { focus = BAV_military_focus_1 }
 	mutually_exclusive = { focus = BAV_5 }
 	available = {
 		
@@ -179,7 +183,7 @@ shared_focus = {
 	cost = 5
 	x = 7
 	y = 5
-	prerequisite = { focus = BAV_3 }
+	prerequisite = { focus = BAV_military_focus_1 }
 	mutually_exclusive = { focus = BAV_4}
 	available = {
 		
@@ -200,7 +204,7 @@ shared_focus = {
 	cost = 5
 	x = 9
 	y = 5
-	prerequisite = { focus = BAV_3}
+	prerequisite = { focus = BAV_military_focus_1 }
 	mutually_exclusive = { focus = BAV_7}
 	available = {
 		
@@ -221,7 +225,7 @@ shared_focus = {
 	cost = 5
 	x = 11
 	y = 5
-	prerequisite = { focus = BAV_3}
+	prerequisite = { focus = BAV_military_focus_1 }
 	mutually_exclusive = { focus = BAV_6}
 	available = {
 		

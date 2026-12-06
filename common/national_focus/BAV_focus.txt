@@ -18,5 +18,5 @@ focus_tree = {
 		y = 3000
 	}
 	
-	shared_focus = BAV_military_focus_1
+	shared_focus = BAV_military_rearmament_focus_1
 }
