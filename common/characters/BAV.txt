@@ -12,4 +12,46 @@ characters = {
 			expire = "1960.1.1.1"
 		}
 	}
+
+	BAV_funny_valentine = {
+		name = BAV_funny_valentine
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BAV_funny_valentine
+			}
+	}
+		country_leader = {
+			ideology = valentinethought
+			traits = { hawk economist }
+			expire = "1960.1.1.1"
+		}
+	}
+
+	BAV_von_stroheim = {
+		name = BAV_von_stroheim
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BAV_von_stroheim
+			}
+			army = {
+				large = GFX_portrait_BAV_von_stroheim
+				small = GFX_ideas_BAV_von_stroheim_small
+			}
+		}
+
+		corps_commander = {
+			traits = { trickster infantry_expert trait_reckless }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = von_stroheim
+			ledger = army
+			traits = { army_chief_offensive_2 }
+		}
+	}
 }

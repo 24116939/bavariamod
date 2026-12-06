@@ -3,4 +3,16 @@ spriteTypes = {
 		name = "GFX_portrait_BAV_Royal_Council"
 		texturefile = "gfx/leaders/BAV/BAV_Royal_Council.tga"
 	}
+	spriteType = {
+		name = "GFX_portrait_BAV_funny_valentine"
+		texturefile = "gfx/leaders/BAV/BAV_funny_valentine.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_BAV_von_stroheim"
+		texturefile = "gfx/leaders/BAV/BAV_von_stroheim.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_von_stroheim_small"
+		texturefile = "gfx/interface/ideas/BAV_von_stroheim_small.dds"
+	}
 }
