@@ -15,4 +15,36 @@ spriteTypes = {
 		name = "GFX_ideas_BAV_von_stroheim_small"
 		texturefile = "gfx/interface/ideas/BAV_von_stroheim_small.dds"
 	}
+	spriteType = {
+		name = "GFX_portrait_BAV_ringo_roadigan"
+		texturefile = "gfx/leaders/BAV/BAV_ringo_roadigan.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_ringo_roadigan_small"
+		texturefile = "gfx/interface/ideas/BAV_ringo_roadigan_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_hotpants_small"
+		texturefile = "gfx/interface/ideas/BAV_hotpants_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_blackmore_small"
+		texturefile = "gfx/interface/ideas/BAV_blackmore_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_speedwagon_small"
+		texturefile = "gfx/interface/ideas/BAV_speedwagon_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_polnareff_small"
+		texturefile = "gfx/interface/ideas/BAV_polnareff_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_melone_small"
+		texturefile = "gfx/interface/ideas/BAV_melone_small.dds"
+	}
+	spriteType = {
+		name = "GFX_ideas_BAV_steven_steel_small"
+		texturefile = "gfx/interface/ideas/BAV_steven_steel_small.dds"
+	}
 }

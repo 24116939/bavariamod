@@ -4,4 +4,26 @@ leader_traits = {
 		sprite = 1
 		neutrality_drift = 0.05
 	}
+
+	BAV_unelected_regency = {
+		random = no
+		sprite = 1
+		stability_weekly = -0.005
+		stability_factor = -0.3
+		political_power_gain = -0.5
+		party_popularity_stability_factor = -0.15
+		industrial_capacity_factory = -0.25
+		recruitable_population = -0.01
+		democratic_drift = -0.1
+	}
+
+	BAV_dojyan = {
+		random = no
+		sprite = 1
+		stability_factor = 0.15
+		political_power_gain = 0.1
+		patriotism_drift = 0.15
+		industrial_capacity_factory = 0.1
+		consumer_goods_factor = -0.15
+	}
 }
